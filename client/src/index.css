@@ -1,0 +1,6 @@
+@import "tailwindcss";
+body{@apply bg-[#2b2a3a] text-[#e6e4f0];font-family:"Segoe UI",system-ui,sans-serif}
+input,textarea,select{@apply w-full rounded-md bg-[#1c1b28] p-3 outline-none focus:ring-2 ring-[#f0a848]}
+button{@apply cursor-pointer disabled:opacity-50}
+.btn{@apply rounded-md bg-[#f0a848] px-4 py-2 font-semibold text-[#1c1b28] hover:brightness-110}
+.card{@apply rounded-lg bg-[#343347] p-4 space-y-3}
